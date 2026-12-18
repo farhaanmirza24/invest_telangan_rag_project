@@ -284,7 +284,7 @@ Combining both approaches improves retrieval coverage and reduces dependence on 
 ## 7. Project Structure
 
 ```text
-invest_telangan_hybrid_gemini/
+invest_telangan_hybrid_rag_project/
 │
 ├── app.py
 │
