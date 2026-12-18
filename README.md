@@ -419,7 +419,7 @@ All integer settings are validated when the application loads.
 | Variable                 | Default Value                 | Description                                     |
 | ------------------------ | ----------------------------- | ----------------------------------------------- |
 | `GEMINI_API_KEY`         | Required                      | Google Gemini authentication key                |
-| `GEMINI_CHAT_MODEL`      | `gemini-2.5-flash`            | Gemini model used for answer generation         |
+| `GEMINI_CHAT_MODEL`      | `gemini-3.5-flash-lite`       | Gemini model used for answer generation         |
 | `GEMINI_EMBEDDING_MODEL` | `models/gemini-embedding-001` | Gemini embedding model                          |
 | `PARENT_CHUNK_SIZE`      | `1800`                        | Parent chunk size in characters                 |
 | `PARENT_CHUNK_OVERLAP`   | `150`                         | Parent chunk overlap                            |
